@@ -4,17 +4,17 @@ Pre-final year B.Tech student targeting Software Engineering roles. I enjoy buil
 
 -  **Currently exploring:** System Design and Machine Learning fundamentals
 -  **Core Stack:** C++, Python, PyTorch, scikit-learn, FastAPI
--  **Reach me:** [LinkedIn](https://www.linkedin.com/in/annant-pathak) · [LeetCode](https://leetcode.com/u/Blackstorm__007/) · [your.email@example.com](mailto:annantpathak@gmail.com)
+-  **Reach me:** [LinkedIn](https://www.linkedin.com/in/annant-pathak) · [LeetCode](https://leetcode.com/u/Blackstorm__007/) · [annantpathak@gmail.com](mailto:annantpathak@gmail.com)
 
 ---
 
 ### Featured Projects
 
-- **[LLM from Scratch](https://github.com/Blackstorm-619/llm-from-scratch-solo)** `Python` `PyTorch`  
+- **[LLM from Scratch](https://github.com/Blackstorm-619/llm_from_scratch_solo)** `Python` `PyTorch`  
   Implemented a GPT-style Large Language Model from first principles—covering tokenization, multi-head self-attention, transformer blocks, and pretraining loops.
 
 - **[FeedRank](https://github.com/Blackstorm-619/feedrank)** `C++` / `Python`  
   A social feed ranking engine built using core data structures and algorithms to score, prioritize, and serve relevant content efficiently.
 
-- **[Pathfinding Visualiser](https://github.com/Blackstorm-619/pathfinding-visualiser)** `C++`  
+- **[Pathfinding Visualiser](https://github.com/Blackstorm-619/pathfinding_visualiser)** `C++`  
   Interactive graph traversal simulator demonstrating shortest-path and search algorithms including A*, Dijkstra, BFS, and DFS.
