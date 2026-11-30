@@ -2,8 +2,8 @@
 
 # Annant Pathak
 
-Pre-final year B.Tech CS student targeting Software Engineering roles.  
-I build software from the ground up — from graph algorithms in C++ to transformer architectures and backend APIs in Python.
+Pre-final year B.Tech student targeting Software Engineering roles.  
+I build software from the ground up - from graph algorithms in C++ to transformer architectures and backend APIs in Python.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/annant-pathak)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Blackstorm__007/)
