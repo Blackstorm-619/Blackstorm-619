@@ -16,7 +16,7 @@ I build software from the ground up - from graph algorithms in C++ to transforme
 ### What I'm Working On
 
 - Learning system design, distributed systems, and core machine learning concepts
-- Practicing data structures and algorithms in C++ on LeetCode
+- Practicing data structures and algorithms in C++ on LeetCode and gfg
 - Building backend services and digging into how LLMs work under the hood
 
 ---
