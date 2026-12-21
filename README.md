@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Annant Pathak
+# Annant Pathak
 
 <a href="https://github.com/Blackstorm-619">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Pre-final+year+B.Tech+student;Aspiring+Software+Engineer;C%2B%2B+%7C+Python+%7C+PyTorch+%7C+FastAPI;Building+LLMs+from+scratch" alt="Typing SVG" />
