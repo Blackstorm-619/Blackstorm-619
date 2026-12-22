@@ -8,9 +8,7 @@
 
 I build software from the ground up, from graph algorithms in C++ to transformer architectures and backend APIs in Python.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-annant--pathak-8BE9FD?style=for-the-badge&labelColor=282A36)](https://www.linkedin.com/in/annant-pathak)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Blackstorm____007-FFB86C?style=for-the-badge&labelColor=282A36)](https://leetcode.com/u/Blackstorm__007/)
-[![Email](https://img.shields.io/badge/Email-annantpathak%40gmail.com-FF79C6?style=for-the-badge&labelColor=282A36)](mailto:annantpathak@gmail.com)
+**[LinkedIn](https://www.linkedin.com/in/annant-pathak)** · **[LeetCode](https://leetcode.com/u/Blackstorm__007/)** · **[Email](mailto:annantpathak@gmail.com)**
 <!-- [![Resume](https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=readdotcv&logoColor=white)](YOUR_RESUME_LINK) -->
 
 </div>
@@ -25,13 +23,13 @@ I build software from the ground up, from graph algorithms in C++ to transformer
 - **Backend engineering**: building APIs and services with FastAPI
 
 ---
-
 ### Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,py,pytorch,sklearn,fastapi,git,linux&theme=dark" alt="Tech Stack" />
-</p>
-
+| | |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,py&theme=dark" height="40" /> |
+| **ML & Backend** | <img src="https://skillicons.dev/icons?i=pytorch,sklearn,fastapi&theme=dark" height="40" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,linux&theme=dark" height="40" /> |
 ---
 
 ### Featured Projects
