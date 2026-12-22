@@ -8,9 +8,9 @@
 
 I build software from the ground up, from graph algorithms in C++ to transformer architectures and backend APIs in Python.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/annant-pathak)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Blackstorm__007/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:annantpathak@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-annant--pathak-8BE9FD?style=for-the-badge&labelColor=282A36)](https://www.linkedin.com/in/annant-pathak)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Blackstorm____007-FFB86C?style=for-the-badge&labelColor=282A36)](https://leetcode.com/u/Blackstorm__007/)
+[![Email](https://img.shields.io/badge/Email-annantpathak%40gmail.com-FF79C6?style=for-the-badge&labelColor=282A36)](mailto:annantpathak@gmail.com)
 <!-- [![Resume](https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=readdotcv&logoColor=white)](YOUR_RESUME_LINK) -->
 
 </div>
@@ -28,18 +28,9 @@ I build software from the ground up, from graph algorithms in C++ to transformer
 
 ### Tech Stack
 
-**Languages**  
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**ML & Backend**  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-**Tools**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,py,pytorch,sklearn,fastapi,git,linux&theme=dark" alt="Tech Stack" />
+</p>
 
 ---
 
