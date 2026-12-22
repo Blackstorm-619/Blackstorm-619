@@ -25,11 +25,19 @@ I build software from the ground up, from graph algorithms in C++ to transformer
 ---
 ### Tech Stack
 
-| | |
-| :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,py&theme=dark" height="40" /> |
-| **ML & Backend** | <img src="https://skillicons.dev/icons?i=pytorch,sklearn,fastapi&theme=dark" height="40" /> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,linux&theme=dark" height="40" /> |
+**Languages**  
+![C++](https://img.shields.io/badge/C++-282A36?style=for-the-badge&logo=cplusplus&logoColor=BD93F9)
+![Python](https://img.shields.io/badge/Python-282A36?style=for-the-badge&logo=python&logoColor=BD93F9)
+
+**ML & Backend**  
+![PyTorch](https://img.shields.io/badge/PyTorch-282A36?style=for-the-badge&logo=pytorch&logoColor=FF79C6)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-282A36?style=for-the-badge&logo=scikitlearn&logoColor=FF79C6)
+![FastAPI](https://img.shields.io/badge/FastAPI-282A36?style=for-the-badge&logo=fastapi&logoColor=FF79C6)
+
+**Tools**  
+![Git](https://img.shields.io/badge/Git-282A36?style=for-the-badge&logo=git&logoColor=50FA7B)
+![Linux](https://img.shields.io/badge/Linux-282A36?style=for-the-badge&logo=linux&logoColor=50FA7B)
+
 ---
 
 ### Featured Projects
