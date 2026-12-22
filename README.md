@@ -3,7 +3,7 @@
 # Annant Pathak
 
 <a href="https://github.com/Blackstorm-619">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Pre-final+year+B.Tech+student;Aspiring+Software+Engineer;C%2B%2B+%7C+Python+%7C+PyTorch+%7C+FastAPI;Building+LLMs+from+scratch" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Pre-final+year+B.Tech+student;Aspiring+Software+Engineer;C%2B%2B+%7C+Python+%7C+PyTorch+%7C+FastAPI;Building+LLMs+from+scratch" alt="Typing SVG" />
 </a>
 
 I build software from the ground up, from graph algorithms in C++ to transformer architectures and backend APIs in Python.
@@ -70,8 +70,8 @@ An interactive tool for watching graph traversal algorithms work step by step.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Blackstorm-619&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Blackstorm-619&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Blackstorm-619&show_icons=true&theme=dracula&hide_border=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Blackstorm-619&layout=compact&theme=dracula&hide_border=true&langs_count=6" alt="Top Languages" />
 
 <br/>
 
