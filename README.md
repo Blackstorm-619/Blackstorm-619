@@ -8,7 +8,9 @@
 
 I build software from the ground up, from graph algorithms in C++ to transformer architectures and backend APIs in Python.
 
-**[LinkedIn](https://www.linkedin.com/in/annant-pathak)** · **[LeetCode](https://leetcode.com/u/Blackstorm__007/)** · **[Email](mailto:annantpathak@gmail.com)**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/annant-pathak)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Blackstorm__007/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:annantpathak@gmail.com))**
 <!-- [![Resume](https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=readdotcv&logoColor=white)](YOUR_RESUME_LINK) -->
 
 </div>
@@ -23,21 +25,17 @@ I build software from the ground up, from graph algorithms in C++ to transformer
 - **Backend engineering**: building APIs and services with FastAPI
 
 ---
+
 ### Tech Stack
 
 **Languages**  
-![C++](https://img.shields.io/badge/C++-282A36?style=for-the-badge&logo=cplusplus&logoColor=BD93F9)
-![Python](https://img.shields.io/badge/Python-282A36?style=for-the-badge&logo=python&logoColor=BD93F9)
+<img src="https://skillicons.dev/icons?i=cpp,py&theme=dark" height="45" alt="C++, Python" />
 
 **ML & Backend**  
-![PyTorch](https://img.shields.io/badge/PyTorch-282A36?style=for-the-badge&logo=pytorch&logoColor=FF79C6)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-282A36?style=for-the-badge&logo=scikitlearn&logoColor=FF79C6)
-![FastAPI](https://img.shields.io/badge/FastAPI-282A36?style=for-the-badge&logo=fastapi&logoColor=FF79C6)
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,fastapi&theme=dark" height="45" alt="PyTorch, scikit-learn, FastAPI" />
 
 **Tools**  
-![Git](https://img.shields.io/badge/Git-282A36?style=for-the-badge&logo=git&logoColor=50FA7B)
-![Linux](https://img.shields.io/badge/Linux-282A36?style=for-the-badge&logo=linux&logoColor=50FA7B)
-
+<img src="https://skillicons.dev/icons?i=git,linux&theme=dark" height="45" alt="Git, Linux" />
 ---
 
 ### Featured Projects
