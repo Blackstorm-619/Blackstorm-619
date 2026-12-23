@@ -53,7 +53,7 @@ A social feed ranking engine that scores, sorts, and serves relevant posts.
 - Built around core data structures and algorithms for efficient ranking
 <!-- Add: which structures (heaps? hash maps?), ranking signals, or throughput/latency numbers -->
 
-#### [Pathfinding Visualiser](https://github.com/Blackstorm-619/pathfinding-visualizer)
+#### [Pathfinding Visualizer](https://github.com/Blackstorm-619/pathfinding-visualizer)
 `C++`  
 An interactive tool for watching graph traversal algorithms work step by step.
 - Implements A*, Dijkstra, BFS, and DFS
