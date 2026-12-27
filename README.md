@@ -35,30 +35,43 @@ I build software from the ground up, from graph algorithms in C++ to transformer
 **ML & Backend**  
 <img src="https://skillicons.dev/icons?i=pytorch,sklearn,fastapi&theme=dark" height="45" alt="PyTorch, scikit-learn, FastAPI" />
 
+**Web3 & Frontend**  
+<img src="https://skillicons.dev/icons?i=solidity,ts,react,vite&theme=dark" height="45" alt="Solidity, TypeScript, React, Vite" />  
+
 **Tools**  
 <img src="https://skillicons.dev/icons?i=git,linux&theme=dark" height="45" alt="Git, Linux" />
+
 ---
 
 ### Featured Projects
 
-#### [LLM from Scratch](https://github.com/Blackstorm-619/llm_from_scratch_solo)
-`Python` `PyTorch`  
-A GPT-style language model built from first principles.
-- Implemented tokenization, multi-head self-attention, and transformer blocks
-- Wrote the full pretraining loop end to end
-<!-- Add one concrete result: parameter count, dataset, final loss, or a sample generation -->
+#### [Motiverse Video Query](https://github.com/Blackstorm-619/Motiverse_video_query)
+`Python` `FastAPI` `AWS Bedrock` `React` `TypeScript`  
+Natural-language search over dashcam video metadata. **2nd place, MotiveVerse AI Hackathon 2025.**
+- Claude on Amazon Bedrock turns each query into a JSON filter, and five domain rules correct its systematic mistakes
+- Scored **83.2/90** on the hidden test set, up from about 75/90 for the model alone
+- FastAPI backend and a Vite + React UI that shows every step, from parser output to applied filter
+
+#### [GPT-2 from Scratch](https://github.com/Blackstorm-619/LLM_from_scratch_solo)
+`Python` `PyTorch` `FastAPI` `React`  
+GPT-2 built from first principles in PyTorch, served through FastAPI and a React app that lets you look inside the model while it writes.
+- Implemented tokenization, multi-head attention, transformer blocks, pretraining and fine-tuning, plus a KV cache that speeds up generation about 3× on CPU
+- Fine-tuned models match the book: **95.67%** spam test accuracy and a **50.27** instruction judge score
+- The app shows the logit lens, attention maps, and each token's top-5 alternatives as text streams in
 
 #### [FeedRank](https://github.com/Blackstorm-619/feedrank)
-`C++` `Python`  
-A social feed ranking engine that scores, sorts, and serves relevant posts.
-- Built around core data structures and algorithms for efficient ranking
-<!-- Add: which structures (heaps? hash maps?), ranking signals, or throughput/latency numbers -->
+`C++17` `SQLite` `React` `TypeScript` `Docker`  
+A social feed whose ranking engine is written in C++17.
+- Scores posts by engagement with time decay, and picks the top *k* with a bounded min-heap in **O(n log k)**
+- Crow REST API on SQLite, with a React frontend that animates rank changes live as people like and comment
+- Docker Compose setup where unit tests run during the build
 
 #### [Pathfinding Visualizer](https://github.com/Blackstorm-619/pathfinding-visualizer)
-`C++`  
-An interactive tool for watching graph traversal algorithms work step by step.
-- Implements A*, Dijkstra, BFS, and DFS
-<!-- Add a GIF/screenshot here, it's the single best upgrade for a visual project -->
+`C++17` `SFML` `React` `Vite`  
+Dijkstra, A\*, BFS and DFS on an editable grid, from one C++ core shared by a desktop app and a web app.
+- Web visualizer replays each search, and a Compare view races all four algorithms on the same maze
+
+<img src="https://raw.githubusercontent.com/Blackstorm-619/pathfinding-visualizer/main/docs/media/demo.gif" width="600" alt="A* solving a maze, then Dijkstra, A*, BFS and DFS racing side by side" />
 
 ---
 
