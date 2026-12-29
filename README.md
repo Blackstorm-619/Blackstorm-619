@@ -8,11 +8,7 @@
 
 I build software from the ground up, from graph algorithms in C++ to transformer architectures and backend APIs in Python.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-BD93F9?style=for-the-badge&logo=githubpages&logoColor=white)](https://blackstorm-619.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/annant-pathak)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Blackstorm__007/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:annantpathak@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=readdotcv&logoColor=white)](https://blackstorm-619.github.io/resume.pdf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%236B4FBB.svg?logo=githubpages&logoColor=white)](https://blackstorm-619.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/annant-pathak) [![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?logo=leetcode&logoColor=black)](https://leetcode.com/u/Blackstorm__007/) [![Email](https://img.shields.io/badge/Email-%23D14836.svg?logo=gmail&logoColor=white)](mailto:annantpathak@gmail.com) [![Resume](https://img.shields.io/badge/Resume-%2344475A.svg?logo=readdotcv&logoColor=white)](https://blackstorm-619.github.io/resume.pdf)
 
 </div>
 
@@ -30,16 +26,23 @@ I build software from the ground up, from graph algorithms in C++ to transformer
 ### Tech Stack
 
 **Languages**  
-<img src="https://skillicons.dev/icons?i=cpp,py&theme=dark" height="45" alt="C++, Python" />
+<a href="https://isocpp.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" height="45" /></a>&nbsp;&nbsp;
+<a href="https://www.python.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" height="45" /></a>
 
 **ML & Backend**  
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,fastapi&theme=dark" height="45" alt="PyTorch, scikit-learn, FastAPI" />
+<a href="https://pytorch.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" height="45" /></a>&nbsp;&nbsp;
+<a href="https://scikit-learn.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" height="45" /></a>&nbsp;&nbsp;
+<a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" height="45" /></a>
 
 **Web3 & Frontend**  
-<img src="https://skillicons.dev/icons?i=solidity,ts,react,vite&theme=dark" height="45" alt="Solidity, TypeScript, React, Vite" />  
+<a href="https://soliditylang.org/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/solidity/F8F8F2"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" alt="Solidity" height="45" /></picture></a>&nbsp;&nbsp;
+<a href="https://www.typescriptlang.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" height="45" /></a>&nbsp;&nbsp;
+<a href="https://react.dev/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" height="45" /></a>&nbsp;&nbsp;
+<a href="https://vite.dev/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" alt="Vite" height="45" /></a>
 
 **Tools**  
-<img src="https://skillicons.dev/icons?i=git,linux&theme=dark" height="45" alt="Git, Linux" />
+<a href="https://git-scm.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" height="45" /></a>&nbsp;&nbsp;
+<a href="https://www.kernel.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" height="45" /></a>
 
 ---
 
