@@ -11,6 +11,7 @@ I build software from the ground up, from graph algorithms in C++ to transformer
 [![Portfolio](https://img.shields.io/badge/Portfolio-%236B4FBB.svg?logo=githubpages&logoColor=white)](https://blackstorm-619.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/annant-pathak) [![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?logo=leetcode&logoColor=black)](https://leetcode.com/u/Blackstorm__007/) [![Email](https://img.shields.io/badge/Email-%23D14836.svg?logo=gmail&logoColor=white)](mailto:annantpathak@gmail.com) [![Resume](https://img.shields.io/badge/Resume-%2344475A.svg?logo=readdotcv&logoColor=white)](https://blackstorm-619.github.io/resume.pdf)
 
 </div>
+
 ---
 
 ### What I'm Working On
